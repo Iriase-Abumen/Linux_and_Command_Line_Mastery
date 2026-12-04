@@ -1,0 +1,14 @@
+Fri Dec  4 02:25:15 PM WAT 2026
+total 28
+drwxrwxr-x 3 unicaf unicaf 4096 Dec  4 13:42 NewDirectory
+drwxrwxr-x 2 unicaf unicaf 4096 Dec  4 14:18 Screenshots
+-rw-rw-r-- 1 unicaf unicaf   32 Dec  4 14:25 files.txt
+drwxrwxr-x 2 unicaf unicaf 4096 Dec  4 14:24 linux-practice
+-rwxrw-r-- 1 unicaf unicaf    0 Dec  4 14:04 script.sh
+-rw-rw-r-- 1 unicaf unicaf  331 Dec  4 13:09 text.txt
+-rw-rw-r-- 1 unicaf unicaf  331 Dec  4 13:10 text1.txt
+-rw-rw-r-- 1 unicaf unicaf    0 Dec  4 13:04 text2.txt
+-rw-rw-r-- 1 unicaf unicaf   13 Dec  4 13:04 text3.txt
+Fri Dec  4 02:25:40 PM WAT 2026
+unicaf-ThinkBook-14-G8-IRL
+/home/unicaf/Documents/Mini_Projects/Linux_and_Command_Line_Mastery
